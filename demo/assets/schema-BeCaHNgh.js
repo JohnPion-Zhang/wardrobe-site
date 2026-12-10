@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-sJBDdmOt.js";import{In as t,Yn as n,ln as r}from"./schemas-oenefqOT.js";var i;function a(){return(a=e((()=>{r(),i=t({id:n(),name:n(),slot:n()})})))()}export{a as n,i as t};
