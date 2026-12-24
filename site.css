@@ -7,3 +7,7 @@ table { border-collapse: collapse; width: 100%; }
 th, td { border: 1px solid currentColor; padding: 0.4rem 0.6rem; text-align: left; }
 pre { overflow-x: auto; padding: 0.75rem; }
 code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; }
+a[href^="intent:"] { display: block; margin: 0.5rem 0 1rem; padding: 1rem; border-radius: 0.5rem; background: #111113; color: #fff; font-size: 1.25rem; font-weight: 600; text-align: center; text-decoration: none; }
+@media (prefers-color-scheme: dark) {
+  a[href^="intent:"] { background: #ededef; color: #111113; }
+}
